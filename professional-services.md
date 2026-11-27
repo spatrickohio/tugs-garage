@@ -55,6 +55,12 @@ Depending on the assignment, deliverables may include:
 
 We do not promise favorable reviews. Feedback remains independent, and we do not present field evaluations as laboratory certification.
 
+## Manufacturer Relationships & Evaluation Integrity
+
+Tug's Garage LLC values long-term manufacturer relationships built on mutual respect, transparency, and professional integrity. Manufacturer support does not compromise the independence of our evaluations, and comparative testing is conducted to educate consumers rather than discredit competing manufacturers.
+
+We respect existing commitments and protect confidential manufacturer communications. Manufacturer-provided products, affiliate relationships, and other material support are disclosed where relevant to public-facing content. Comparative evaluations apply consistent, appropriate criteria and report strengths, limitations, and application suitability without preferential treatment.
+
 ### Recent Evaluation Work
 
 Tug's Garage LLC completed a formal field evaluation of the **Third Reality Gen3 Smart Plug with Power Meter (3RSP02064Z)**, covering real-world Home Assistant/Zigbee operation, switching behavior, selected electrical measurements, and the Metering Only feature. The completed report was delivered privately to the manufacturer in November 2026.
