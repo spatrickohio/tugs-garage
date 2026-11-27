@@ -27,6 +27,10 @@ We welcome inquiries about **paid, independent product evaluation projects**. De
 
 Tug's Garage LLC has completed a formal field evaluation of the Third Reality Gen3 Smart Plug and delivered the report directly to the manufacturer. Manufacturer-specific reports are not published without appropriate permission.
 
+### Manufacturer Relationships & Evaluation Integrity
+
+Tug's Garage LLC values long-term manufacturer relationships built on mutual respect, transparency, and professional integrity. Manufacturer support does not compromise the independence of our evaluations, and comparative testing is conducted to educate consumers rather than discredit competing manufacturers.
+
 **[Learn how we work with manufacturers](professional-services.md)**
 
 ## Experience & Approach
