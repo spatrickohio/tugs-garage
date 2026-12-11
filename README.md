@@ -1,14 +1,12 @@
-[![Tug's Garage LLC — Independent Product Testing & Field Evaluation](tugs-garage-llc-banner.png)](https://spatrickohio.github.io/tugs-garage/)
+[![Tug’s Garage — More Than a Garage.](tugs-garage-logo.png)](https://spatrickohio.github.io/tugs-garage/)
 
 # Tug's Garage LLC
 
-**Independent Product Testing & Field Evaluation**
+**More Than a Garage.**
 
-**Real-world testing. Practical electrical experience. Useful manufacturer feedback.**
+Tug’s Garage LLC explores home automation with Home Assistant, electronics, and technology through hands-on product reviews and demonstrations.
 
-Tug's Garage LLC works with manufacturers to evaluate products in actual operating environments. We focus on how equipment performs, integrates, and holds up in everyday use—not just what a product claims on the box.
-
-Our work combines hands-on product evaluation, practical electrical measurements where appropriate, usability and reliability observations, and clear documentation of findings and limitations.
+We share practical troubleshooting, educational content, and software projects that help people understand how their equipment works, solve everyday problems, and build more reliable systems.
 
 **[Explore Professional Evaluation Services](professional-services.md)** · **[Discuss an Evaluation](mailto:tugsgarage@gmail.com)**
 
