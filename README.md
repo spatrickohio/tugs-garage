@@ -4,24 +4,28 @@
 
 **More Than a Garage.**
 
-Tug’s Garage LLC explores home automation with Home Assistant, electronics, and technology through hands-on product reviews and demonstrations.
+Tug's Garage brings together over 30 years of industrial electrical and maintenance experience with modern technology, smart home automation, hands-on product reviews and practical problem-solving.
 
-We share practical troubleshooting, educational content, and software projects that help people understand how their equipment works, solve everyday problems, and build more reliable systems.
+Our mission is to explore technology, share knowledge, develop useful solutions and help people better understand the equipment and systems they use every day.
 
-**[Explore Professional Evaluation Services](professional-services.md)** · **[Discuss an Evaluation](mailto:tugsgarage@gmail.com)**
+From Home Assistant and electronics to DIY projects and technical education, Tug's Garage is about real experience, practical knowledge and continuous learning.
 
-## What We Evaluate
+**Diagnose it. Understand it. Fix it right.**
 
-- **Smart-home and connected devices:** Zigbee, Matter, Wi-Fi, Home Assistant integrations, sensors, smart plugs, switches, and monitoring equipment
-- **Tools and workshop equipment:** Hand tools, electrical and automotive tools, equipment features, ergonomics, and real-world performance
-- **Automotive products and accessories:** Selected components, fitment considerations, installation practicality, and operation where suitable
-- **Electrical and monitoring applications:** Practical measurements, controls, troubleshooting, reliability, and equipment behavior
+## What We Do
+{: #what-we-evaluate}
 
-Evaluation scope depends on the product, available test equipment, and agreed objectives.
+- **Technology and smart home automation:** Explore electronics, Home Assistant integrations, Zigbee, Matter, Wi-Fi, sensors, smart plugs, switches, and monitoring equipment.
+- **Hands-on product reviews and demonstrations:** Show how connected devices, workshop equipment, electrical and automotive tools, and selected automotive accessories perform and fit into everyday use.
+- **Practical electrical troubleshooting:** Use measurements and monitoring to understand equipment behavior, diagnose problems, and improve reliability.
+- **DIY projects and software development:** Build and share practical tools, automations, and monitoring projects.
+- **Educational content and technical resources:** Create videos, articles, and guides that explain how equipment works and how to troubleshoot it.
 
 ## Working With Manufacturers
 
-We welcome inquiries about **paid, independent product evaluation projects**. Depending on the assignment, deliverables may include a private field evaluation report, practical test observations, measurements, photographs, and recommendations. Public reviews or video demonstrations are optional—not a requirement of a professional evaluation.
+We collaborate with manufacturers on content creation, including hands-on reviews, product demonstrations, and educational resources that show how equipment works in everyday use.
+
+We also offer paid, independent field evaluations for selected products. Scope depends on the product, available test equipment, and agreed objectives. Deliverables can include a private report, observations, measurements, photographs, and recommendations. Public reviews and video demonstrations are optional. Field evaluations are separate from certified laboratory testing.
 
 Tug's Garage LLC has completed a formal field evaluation of the Third Reality Gen3 Smart Plug and delivered the report directly to the manufacturer. Manufacturer-specific reports are not published without appropriate permission.
 
@@ -31,9 +35,11 @@ Tug's Garage LLC values long-term manufacturer relationships built on mutual res
 
 **[Learn how we work with manufacturers](professional-services.md)**
 
+**[Explore Professional Evaluation Services](professional-services.md)** · **[Discuss an Evaluation](mailto:tugsgarage@gmail.com)**
+
 ## Experience & Approach
 
-Tug's Garage draws on extensive industrial electrical maintenance, troubleshooting, equipment integration, and practical hands-on experience. We distinguish manufacturer specifications, observed behavior, and actual measurements. Our evaluations are independent field assessments, **not certified laboratory testing**.
+We apply industrial electrical maintenance, troubleshooting, and equipment integration experience to the technology we use and teach. In our reviews, demonstrations, and projects, we distinguish manufacturer specifications, observed behavior, and actual measurements.
 
 Our guiding principles remain simple: **Awareness Before Automation. Monitoring Before Control. Reliability Over Complexity.**
 
@@ -56,11 +62,11 @@ Our guiding principles remain simple: **Awareness Before Automation. Monitoring 
 - [Dehumidifier Monitoring 101](dehumidifier-monitoring-101.md)
 - [Well Pump Monitoring 101](well-pump-monitoring-101.md)
 
-These articles share the practical monitoring philosophy behind our evaluations and projects.
+These articles explain the monitoring principles behind our projects and show how to apply them at home.
 
 ## Contact Tug's Garage LLC
 
-**Manufacturer evaluation inquiries, project discussions, and technical collaborations:**
+**Content and manufacturer collaborations, project discussions, and field evaluation inquiries:**
 
 **Email:** [tugsgarage@gmail.com](mailto:tugsgarage@gmail.com)
 
